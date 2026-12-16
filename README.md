@@ -30,7 +30,7 @@
 | [docs/03-examples-and-verification.md](docs/03-examples-and-verification.md) | 具体例と検証方法（参考例、確認待ちの楽曲・小節、将来の回帰テスト） | 参考例と確認待ち例を記録済み。確定ケースはこれから蓄積 |
 | [docs/04-learning-and-output-protocol.md](docs/04-learning-and-output-protocol.md) | 運指の学習・出力・質問・記録の進め方 | みのりの指定を記述済み（2026-12-16） |
 | [docs/05-teaching-record.md](docs/05-teaching-record.md) | 教授・回答記録（情報が欠けていないか照合するための原記録） | 2026-12-16 の教授・回答を記録済み |
-| [docs/06-killer-append-0-31.md](docs/06-killer-append-0-31.md) | キラー APPEND 33・0〜31小節のMuse運指案、捉え方、Q1〜Q8、数値割り当て | みのりの運指と比較前（2026-12-16） |
+| [docs/06-killer-append-0-31.md](docs/06-killer-append-0-31.md) | キラー APPEND 33・0〜31小節のMuse運指案、捉え方、Q1〜Q8、数値割り当て | みのりの運指と比較しQ9〜Q18を質問中（2026-12-16） |
 
 ## 進め方
 
