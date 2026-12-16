@@ -10,6 +10,8 @@
 
 - 運指について話すときは、必ず該当箇所の譜面データ（数値）と
   譜面画像の両方を見て照らし合わせながら学習する。
+- 譜面画像を見る場合は、score viewer から見る。
+- 譜面データを見る場合は、score viewer の取得元から見る。
 - 譜面画像だけ、または数値だけから運指を判断しない。
 - 運指で分からなかった部分、迷った部分は、具体的な譜面と運指を
   セットにしてまとめる。
@@ -27,11 +29,25 @@
 
 該当箇所について、少なくとも次を照らし合わせる。
 
-- 譜面データ（数値）: 小節、時刻、レーン、幅、ノーツ種別、属性、
-  ロングの始点・中継点・終点、重なりなど
-  （変換方法は [01-chart-data-conversion.md](01-chart-data-conversion.md)）
-- 譜面画像: score viewer の PNG・SVG 保存、またはスクリーンショットで
-  取得した実際の譜面画像
+- 譜面データ（数値）: score viewer の取得元から取得した SUS をもとに、
+  小節、時刻、レーン、幅、ノーツ種別、属性、ロングの始点・中継点・終点、
+  重なりなどを確認する
+  （変換方法は [01-chart-data-conversion.md](01-chart-data-conversion.md)）。
+- 譜面画像: score viewer から見る。運指を描画して出力する場合は、
+  score viewer の PNG・SVG 保存、またはスクリーンショットで取得した
+  実際の譜面画像を使う。
+
+score viewer（`js/main.js` の `loadById`）の SUS 取得元は、曲IDを
+4桁ゼロ埋めした `<id4>` と難易度 `<diff>` に対して、次の順序で試行する。
+
+1. `https://assets.unipjsk.com/startapp/music/music_score/<id4>_01/<diff>`
+2. `https://storage.sekai.best/sekai-jp-assets/music/music_score/<id4>_01/<diff>.sus`
+3. `https://asset3.pjsekai.moe/music/music_score/<id4>_01/<diff>.sus`
+
+譜面データを確認したときは、曲ID・難易度と、実際に取得できた取得元を
+記録する。取得元によって内容が違う可能性があるため、取得元を伏せて
+数値だけを残さない。取得に失敗した場合は、別の出所のデータへ黙って
+置き換えず、そのことを明示する。
 
 数値と画像で食い違いがある場合は、どちらか一方を正として進めず、
 食い違い自体を質問・未確定事項として記録する。
