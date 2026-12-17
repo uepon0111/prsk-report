@@ -31,6 +31,7 @@
 | [docs/04-learning-and-output-protocol.md](docs/04-learning-and-output-protocol.md) | 運指の学習・出力・質問・記録の進め方 | みのりの指定を記述済み（2026-12-16） |
 | [docs/05-teaching-record.md](docs/05-teaching-record.md) | 教授・回答記録（情報が欠けていないか照合するための原記録） | 2026-12-16 の教授・回答を記録済み |
 | [docs/06-killer-append-0-31.md](docs/06-killer-append-0-31.md) | キラー APPEND 33・0〜31小節のMuse運指案、捉え方、Q1〜Q8、数値割り当て | みのりの運指と比較しA1〜A18回答を反映済み（2026-12-16） |
+| [docs/07-suicide-parade-append-0-47.md](docs/07-suicide-parade-append-0-47.md) | スーサイドパレヱド APPEND 32・0〜47小節のMuse運指案、捉え方、検証、Q38〜Q46、A1〜A37適用対応 | Muse運指案と質問を作成済み、みのりの運指・回答待ち（2026-12-17） |
 
 ## 進め方
 
